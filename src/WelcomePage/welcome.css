@@ -1,0 +1,33 @@
+.root {
+    -fx-background-color: #0f0f0f;
+    -fx-background-image: url("neon.png");
+    -fx-background-size: cover;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center center;
+}
+
+.label.title {
+    -fx-text-fill: black;
+    -fx-font-family: "Orbitron";
+    -fx-font-size: 44px;
+    -fx-effect: dropshadow(gaussian,#ffffff , 20, 0.5, 0, 0);
+}
+
+.label.welcome {
+    -fx-text-fill:#ffffff;
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 20px;
+    -fx-effect: glow;
+}
+
+.button.start {
+    -fx-background-color: linear-gradient(to right, #00f2fe, #4facfe);
+    -fx-text-fill: #0f0f0f;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Arial";
+    -fx-background-radius: 15px;
+    -fx-padding: 14 40;
+    -fx-effect: dropshadow(gaussian, #00ffff, 15, 0.5, 0, 0);
+}
+

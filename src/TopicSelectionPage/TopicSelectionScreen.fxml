@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane prefHeight="600" prefWidth="900" styleClass="background-stack" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="TopicSelectionPage.TopicSelectionController">
+    
+    
+    <ScrollPane fitToHeight="true" fitToWidth="true" styleClass="transparent-scroll">
+     <VBox alignment="CENTER" spacing="30" styleClass="background-stack" stylesheets="@Topic.css">
+    <Label fx:id="welcomeLabel"
+       layoutX="20" layoutY="20"
+       text="Welcome, user" 
+       style="-fx-text-fill: white; -fx-font-size: 18px; -fx-font-weight: bold;" />
+
+
+            <Label styleClass="title-label" text="Select a Topic" />
+
+            <FlowPane fx:id="topicFlowPane" alignment="CENTER" hgap="20" prefWrapLength="800" vgap="20">
+
+                
+                <Button onAction="#handleTopicSelection" styleClass="topic-button" text="JAVA" />
+                <Button onAction="#handleTopicSelection" styleClass="topic-button" text="SQL" />
+                <Button onAction="#handleTopicSelection" styleClass="topic-button" text="HTML" />
+                <Button onAction="#handleTopicSelection" styleClass="topic-button" text="CSS" />
+                <Button onAction="#handleTopicSelection" styleClass="topic-button" text="Geography" />
+                <Button onAction="#handleTopicSelection" styleClass="topic-button" text="Sports" />
+                <Button onAction="#handleTopicSelection" styleClass="topic-button" text="Technology" />
+                <Button onAction="#handleTopicSelection" styleClass="topic-button" text="Science" />
+                <Button onAction="#handleTopicSelection" styleClass="topic-button" text="History" />
+                <Button onAction="#handleTopicSelection" styleClass="topic-button" text="Movies" />
+                <Button onAction="#handleTopicSelection" styleClass="topic-button" text="Music" />
+                <Button onAction="#handleTopicSelection" styleClass="topic-button" text="Puzzles" />
+                <Button onAction="#handleTopicSelection" styleClass="topic-button" text="Mathematics" />
+                <Button onAction="#handleTopicSelection" styleClass="topic-button" text="Python" />
+                <Button onAction="#handleTopicSelection" styleClass="topic-button" text="Riddles" />
+                <Button onAction="#handleTopicSelection" styleClass="topic-button" text="Literature" />
+                <Button onAction="#handleTopicSelection" styleClass="topic-button" text="Art" />
+                <Button onAction="#handleTopicSelection" styleClass="topic-button" text="Space" />
+                <Button onAction="#handleTopicSelection" styleClass="topic-button" text="Inventions" />
+                <Button onAction="#handleTopicSelection" styleClass="topic-button" text="Computer Basics" />
+                <Button onAction="#handleTopicSelection" styleClass="topic-button" text="Cyber Security" />
+                <Button onAction="#handleTopicSelection" styleClass="topic-button" text="Famous Quotes" />
+                <Button onAction="#handleTopicSelection" styleClass="topic-button" text="World Capitals" />
+                <Button onAction="#handleTopicSelection" styleClass="topic-button" text="Economics" />
+                <Button onAction="#handleTopicSelection" styleClass="topic-button" text="Biology" />
+                <Button onAction="#handleTopicSelection" styleClass="topic-button" text="Chemistry" />
+                <Button onAction="#handleTopicSelection" styleClass="topic-button" text="Physics" />
+                <Button onAction="#handleTopicSelection" styleClass="topic-button" text="Logic &amp; Reasoning" />
+                <Button onAction="#handleTopicSelection" styleClass="topic-button" text="Mythology" />
+                <Button onAction="#handleTopicSelection" styleClass="topic-button" text="General Knowledge" />
+            </FlowPane>
+        </VBox>
+    </ScrollPane>
+</StackPane>

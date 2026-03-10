@@ -1,0 +1,100 @@
+
+.root-pane {
+
+    -fx-background-color: #0d0d0d;
+    -fx-background-image: url("Glow.png");
+    -fx-background-size: cover;
+    -fx-background-position: center;
+    -fx-background-repeat: no-repeat;
+
+}
+
+.topic-label {
+
+    -fx-font-size: 30px;
+    -fx-text-fill: #00ffff;
+    -fx-font-weight: bold;
+
+    -fx-effect: dropshadow(gaussian, #00ffff, 4, 0.6, 0, 0);
+}
+
+
+.question-label {
+
+    -fx-font-size: 22px;
+
+    -fx-text-fill: #ffffff;
+
+    -fx-padding: 10;
+
+    -fx-background-color: rgba(0,0,0,0.45);
+
+    -fx-background-radius: 8;
+
+    -fx-wrap-text: true;
+}
+
+
+.option-radio {
+
+    -fx-font-size: 16px;
+
+    -fx-text-fill: white;
+
+    -fx-padding: 12 18;
+
+    -fx-background-color: rgba(255,255,255,0.04);
+
+    -fx-background-radius: 8;
+
+    -fx-border-color: rgba(255,255,255,0.15);
+
+    -fx-border-radius: 8;
+
+    -fx-cursor: hand;
+
+    -fx-pref-width: 400px;
+
+}
+
+
+.option-radio:hover {
+
+    -fx-background-color: rgba(0,255,255,0.15);
+
+}
+
+
+.option-radio:selected {
+
+    -fx-text-fill: #00ffff;
+
+    -fx-background-color: rgba(0,255,255,0.25);
+
+}
+
+
+.nav-button{
+
+    -fx-background-color: linear-gradient(to right, #38bdf8, #0ea5e9);
+
+    -fx-text-fill: white;
+
+    -fx-font-size: 15px;
+
+    -fx-font-weight: bold;
+
+    -fx-padding: 10 28;
+
+    -fx-background-radius: 20;
+
+    -fx-cursor: hand;
+
+}
+
+
+.nav-button:hover{
+
+    -fx-background-color: linear-gradient(to right, #0ea5e9, #0284c7);
+
+}
