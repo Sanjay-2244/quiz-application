@@ -1,0 +1,96 @@
+.root {
+    -fx-background-image: url("topic.png");
+    -fx-background-size: cover;
+    -fx-background-position: center;
+    -fx-font-family: "Segoe UI";
+}
+
+
+.label {
+    -fx-text-fill: white;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.text-field,
+.password-field {
+
+    -fx-background-color: rgba(255,255,255,0.9);
+    -fx-text-fill: black;
+
+    -fx-background-radius: 10;
+
+    -fx-padding: 10;
+
+    -fx-font-size: 14px;
+}
+
+.text-field:focused,
+.password-field:focused {
+
+    -fx-border-color: #00c6ff;
+
+    -fx-border-width: 2;
+
+    -fx-border-radius: 10;
+}
+
+
+
+.button {
+
+    -fx-background-color: #00c6ff;
+
+    -fx-text-fill: white;
+
+    -fx-background-radius: 20;
+
+    -fx-padding: 10 20;
+
+    -fx-font-weight: bold;
+
+    -fx-cursor: hand;
+}
+
+.button:hover {
+
+    -fx-background-color: #0072ff;
+}
+
+
+
+.transparent {
+
+    -fx-background-color: transparent;
+
+    -fx-border-color: white;
+
+    -fx-border-radius: 20;
+
+    -fx-text-fill: white;
+}
+
+.transparent:hover {
+
+    -fx-border-color: #00c6ff;
+
+    -fx-text-fill: #00c6ff;
+}
+
+
+
+.signup-link {
+
+    -fx-background-color: transparent;
+
+    -fx-text-fill: #66ccff;
+
+    -fx-underline: true;
+
+    -fx-cursor: hand;
+}
+
+.signup-link:hover {
+
+    -fx-text-fill: white;
+}

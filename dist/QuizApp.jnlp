@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<jnlp spec="1.0" xmlns:jfx="http://javafx.com" href="QuizApp.jnlp">
+  <information>
+    <title>QuizApp</title>
+    <vendor>sanja</vendor>
+    <description>null</description>
+    <offline-allowed/>
+  </information>
+  <resources>
+    <j2se version="1.6+" href="http://java.sun.com/products/autodl/j2se"/>
+    <jar href="QuizApp.jar" size="5354043" download="eager" />
+    <jar href="lib\postgresql-42.7.7.jar" size="1098916" download="eager" />
+  </resources>
+  <applet-desc  width="800" height="600" main-class="com.javafx.main.NoJavaFXFallback"  name="QuizApp" >
+    <param name="requiredFXVersion" value="8.0+"/>
+  </applet-desc>
+  <jfx:javafx-desc  width="800" height="600" main-class="WelcomePage.QuizAppMain"  name="QuizApp" />
+  <update check="always"/>
+</jnlp>

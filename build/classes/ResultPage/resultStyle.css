@@ -1,0 +1,132 @@
+
+
+.result-root{
+
+    -fx-background-color: linear-gradient(to bottom, #1f2937, #111827);
+
+    -fx-font-family: "Segoe UI";
+}
+
+
+
+.result-header{
+
+    -fx-padding: 20;
+
+}
+
+
+
+.result-title{
+
+    -fx-font-size: 32px;
+
+    -fx-font-weight: bold;
+
+    -fx-text-fill: white;
+}
+
+
+
+
+.user-label{
+
+    -fx-font-size: 20px;
+
+    -fx-text-fill: #d1d5db;
+}
+
+
+
+.score-label{
+
+    -fx-font-size: 28px;
+
+    -fx-font-weight: bold;
+
+    -fx-text-fill: #22c55e;
+}
+
+
+
+.results-box{
+
+    -fx-background-color: #1f2937;
+
+    -fx-background-radius: 12;
+
+    -fx-padding: 15;
+
+    -fx-border-color: #374151;
+
+    -fx-border-radius: 12;
+}
+
+
+
+.scroll-pane{
+
+    -fx-background: transparent;
+
+    -fx-background-color: transparent;
+}
+
+
+
+.bottom-buttons{
+
+    -fx-padding: 15;
+}
+
+
+
+
+.primary-button{
+
+    -fx-background-color: #3b82f6;
+
+    -fx-text-fill: white;
+
+    -fx-font-size: 14px;
+
+    -fx-font-weight: bold;
+
+    -fx-background-radius: 20;
+
+    -fx-padding: 10 25;
+
+    -fx-cursor: hand;
+}
+
+.primary-button:hover{
+
+    -fx-background-color: #2563eb;
+}
+
+
+
+.secondary-button{
+
+    -fx-background-color: transparent;
+
+    -fx-border-color: #9ca3af;
+
+    -fx-border-radius: 20;
+
+    -fx-text-fill: #d1d5db;
+
+    -fx-padding: 10 25;
+
+    -fx-cursor: hand;
+}
+
+.secondary-button:hover{
+
+    -fx-border-color: #ffffff;
+
+    -fx-text-fill: white;
+}
+.feedback-label{
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
